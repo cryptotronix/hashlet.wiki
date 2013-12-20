@@ -1,0 +1,1 @@
+Contributions to Cryptotronix require signing the [Cryptotronix Contributor Agreement](http://cryptotronix.files.wordpress.com/2013/12/cryptotronix_cla.pdf).  This is based on the widely used [Oracle Contributor Agreement](http://www.oracle.com/technetwork/community/oca-486395.html). 
