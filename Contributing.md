@@ -1,3 +1,1 @@
-Contributions to Cryptotronix require signing the [Cryptotronix Contributor Agreement](https://github.com/cryptotronix/cca).  Direct link to the pdf is [here](https://github.com/cryptotronix/cca/blob/master/cryptotronix_cla.pdf?raw=true).
-
-This is based on the widely used [Oracle Contributor Agreement](http://www.oracle.com/technetwork/community/oca-486395.html). 
+Hashlet is and will remain free software. I reserve the right to re-license this code under any FSF approved license. Mainly this is so I can downgrade the GPLv3 code to GPLv2 for inclusion into the GNU/Linux kernel.
