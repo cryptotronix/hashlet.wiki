@@ -12,10 +12,11 @@ The first phase is create a standalone monolithic command line application to co
 
 A feature that would be nice to have is the personalization process, but there are some non-trivial details here.
 
-Phase 2: User space daemon.
+
+Phase 2: Migrate to Library
 ----
 
-To allow multiple programs access to the Hashlet, the program should run as daemon.  A library should be created that other programs can link in to communicate with the daemon. 
+Migrate the common features to [libcrypti2c](https://github.com/cryptotronix/libcrypti2c). This will allow other interfaces, beside a CLI, to use the software.
 
 Phase 3: Kernel Module
 ----
