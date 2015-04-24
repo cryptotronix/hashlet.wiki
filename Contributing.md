@@ -1,1 +1,3 @@
-Hashlet is and will remain free software. I reserve the right to re-license this code under any FSF approved license. Mainly this is so I can downgrade the GPLv3 code to GPLv2 for inclusion into the GNU/Linux kernel.
+Hashlet is and will remain free software. It's GPLv3. Most of the core functions are in a [library](https://github.com/cryptotronix/libcrypti2c) that's LGLv3.
+
+If given a choice, I tend to release binaries as GPL and libraries as LGPL.
